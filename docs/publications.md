@@ -8,15 +8,16 @@ permalink: /publications/
 
 ### Pre-prints & under review
 
-Zhao, J., Guo, H., Luo, A.F., & Henderson, M.M. (2026). Receptive-field-constrained stimulus optimization for human early and intermediate visual cortex. [arXiv](https://doi.org/10.48550/arXiv.2609.36391); under review.
-
-Inabathini, I., & Henderson, M.M. (2026). Cross-attention encoding models reveal dynamic spatiotemporal routing across human higher visual cortex. [arXiv](https://doi.org/10.48550/arXiv.2609.36366); under review.
-
 Henderson, M.M., Luo, A.F., Park, S., Tarr, M.J, & Wehbe, L. (2026). Diffusion-based stimulus optimization reveals functional organization across higher visual cortex. [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.05.12.724119v1); in revision. 
  
 Hlayhel, A., Luo, A.F., Wehbe, L., Tarr, M.J., & Henderson, M.M. (2023). Cortical Sensitivity to Real-World Object Size in Natural Images. [bioRxiv](https://doi.org/10.1101/2023.03.17.533179); in revision.
 
 ### Peer-reviewed publications
+
+
+Zhao, J.\*, Guo, H.\*, Luo, A.F., & Henderson, M.M. (2027). Receptive-field-constrained stimulus optimization for human early and intermediate visual cortex. Proceedings of the International Conference on Learning Representations (ICLR); accepted. ([arXiv](https://doi.org/10.48550/arXiv.2609.36391)).
+
+Inabathini, I., & Henderson, M.M. (2027). Cross-attention encoding models reveal dynamic spatiotemporal routing across human higher visual cortex. Proceedings of the International Conference on Learning Representations (ICLR); accepted. ([arXiv](https://doi.org/10.48550/arXiv.2609.36366)).
 
 Diaz, D., & Henderson, M.M. (2026). Eccentricity-Constrained CNN Training Reveals Adaptive Information Coding Around the Visual Field. Proceedings of the Conference on Cognitive Computational Neuroscience ([CCN](https://doi.org/10.32470/0416gfsq)). ([arXiv](https://arxiv.org/abs/2607.19316)). ([pdf](papers/Diaz_CCN_2026.pdf)). ([code & models](https://github.com/DM-Diaz/eccentricity-constrained-simclr)).
 
